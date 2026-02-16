@@ -463,7 +463,7 @@
 **Status:** 🏃 IN PROGRESS
 
 ### Goals
-- [ ] Add `passwordHash` and `emailVerified` columns to users table + migration
+- [x] Add `passwordHash` and `emailVerified` columns to users table + migration
 - [ ] Registration page (`/auth/register`) — email, password, confirm password
 - [ ] Password hashing with bcrypt (or argon2)
 - [ ] Email verification flow: send verification email on register, verify endpoint
