@@ -5,7 +5,7 @@
 
 **Security:**
 - [x] Wire CSRF validation into all Server Actions (projects, proposals, admin, profile)
-- [ ] Fail fast on migration errors at startup — process.exit(1) instead of swallowing (#19-spike)
+- [x] Fail fast on migration errors at startup — process.exit(1) instead of swallowing (#19-spike)
 
 **UX Bug Fixes:**
 - [x] Fix registration form inline validation errors (#30)
