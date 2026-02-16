@@ -4,7 +4,7 @@
 ## Goals
 
 **Vote Bar Chart Redesign (#34):**
-- [ ] Background only on title bar row, not expanded body (#34)
+- [x] Background only on title bar row, not expanded body (#34)
 - [ ] Green bar from left (pro), red bar from right (contra), growing toward each other (#34)
 - [ ] Proportional width: max total votes = 100%, others scale relative (#34)
 - [ ] Sort: descending by (pro - contra), tie-break ascending by negative votes (#34)
