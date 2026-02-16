@@ -631,7 +631,7 @@
 **Status:** 🏃 IN PROGRESS
 
 ### Goals (from deep analysis report)
-- [ ] Fix CSRF timing-safe comparison — use crypto.timingSafeEqual instead of ===
+- [x] Fix CSRF timing-safe comparison — use crypto.timingSafeEqual instead of ===
 - [ ] Sanitize HTML in notification email templates (escapeHtml on proposal titles, user names)
 - [ ] Validate vote value is 1 or -1 in castVote action
 - [ ] Remove unsafe-eval from CSP in middleware.ts
