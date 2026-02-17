@@ -5,9 +5,9 @@
 
 ## Goals
 
-- [x] **Goal 1: Push branch coverage to 95%+** — Target `rbac.ts` (75%), `sanitize.ts` (50%), `mail.ts` (87%), `csrf.ts` (88%), `llm.ts` (88%), `db/index.ts` (83%), `search.ts` (86%), `auth.ts` (90%). Add targeted tests for each uncovered branch.
+- [ ] **Goal 1: Push branch coverage to 95%+** — Target `rbac.ts` (75%), `sanitize.ts` (50%), `mail.ts` (87%), `csrf.ts` (88%), `llm.ts` (88%), `db/index.ts` (83%), `search.ts` (86%), `auth.ts` (90%). Add targeted tests for each uncovered branch.
 
-- [x] **Goal 2: Dark mode WCAG AA audit and fix** — Audit all text/background color pairs in dark mode. Fix any contrast ratio below 4.5:1 for normal text and 3:1 for large text. Deferred carry-over from Sprint 11.
+- [ ] **Goal 2: Dark mode WCAG AA audit and fix** — Audit all text/background color pairs in dark mode. Fix any contrast ratio below 4.5:1 for normal text and 3:1 for large text. Deferred carry-over from Sprint 11.
 
 - [ ] **Goal 3: Icon tooltips / aria-labels on all icon-only buttons** — Find all buttons wrapping only a Lucide icon with no text label. Add `title` and `aria-label` attributes. Deferred carry-over from Sprint 11.
 
