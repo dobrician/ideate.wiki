@@ -6,7 +6,7 @@
 
 ## Goals
 
-- [ ] **Goal 1: Database Index Migration** — Add indexes on 7 missing FK columns: teams.ownerId, webhookDeliveries.webhookId, proposalWorkflowState.currentStageId, permissionRules.createdBy, resourceAcls.grantedBy, aiInsights.dismissedBy, integrations.createdBy.
+- [x] **Goal 1: Database Index Migration** — Add indexes on 7 missing FK columns: teams.ownerId, webhookDeliveries.webhookId, proposalWorkflowState.currentStageId, permissionRules.createdBy, resourceAcls.grantedBy, aiInsights.dismissedBy, integrations.createdBy.
 
 - [ ] **Goal 2: Dependency CVE Fixes** — Run `npm audit fix` to address 9 vulnerabilities (jsPDF, minimatch, rollup). Verify no breaking changes.
 
@@ -24,3 +24,4 @@
 
 | Hash | Description |
 |------|-------------|
+| `bb450a3` | feat(db): Goal 1 — 7 FK indexes + 10 tests |
