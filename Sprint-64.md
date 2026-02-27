@@ -8,7 +8,7 @@
 
 - [x] **Goal 1: Database Index Migration** — Add indexes on 7 missing FK columns: teams.ownerId, webhookDeliveries.webhookId, proposalWorkflowState.currentStageId, permissionRules.createdBy, resourceAcls.grantedBy, aiInsights.dismissedBy, integrations.createdBy.
 
-- [ ] **Goal 2: Dependency CVE Fixes** — Run `npm audit fix` to address 9 vulnerabilities (jsPDF, minimatch, rollup). Verify no breaking changes.
+- [x] **Goal 2: Dependency CVE Fixes** — Run `npm audit fix` to address 9 vulnerabilities (jsPDF, minimatch, rollup). Verify no breaking changes.
 
 - [ ] **Goal 3: WCAG AAA Completion** — Add `aria-busy` to skeleton loaders, apply `prefers-reduced-motion` to Skeleton pulse animation, wire `prefersHighContrast()` in UI, ensure all dialogs have 44px close buttons.
 
@@ -25,3 +25,4 @@
 | Hash | Description |
 |------|-------------|
 | `bb450a3` | feat(db): Goal 1 — 7 FK indexes + 10 tests |
+| `fc0afc7` | fix(deps): Goal 2 — resolve 5 dependency CVEs |
