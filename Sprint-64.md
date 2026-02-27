@@ -10,7 +10,7 @@
 
 - [x] **Goal 2: Dependency CVE Fixes** — Run `npm audit fix` to address 9 vulnerabilities (jsPDF, minimatch, rollup). Verify no breaking changes.
 
-- [ ] **Goal 3: WCAG AAA Completion** — Add `aria-busy` to skeleton loaders, apply `prefers-reduced-motion` to Skeleton pulse animation, wire `prefersHighContrast()` in UI, ensure all dialogs have 44px close buttons.
+- [x] **Goal 3: WCAG AAA Completion** — Add `aria-busy` to skeleton loaders, apply `prefers-reduced-motion` to Skeleton pulse animation, wire `prefersHighContrast()` in UI, ensure all dialogs have 44px close buttons.
 
 - [ ] **Goal 4: CI Pipeline Optimization** — Share `.next/` build artifact between jobs (eliminate 2 redundant builds), cache Playwright browsers, gate docker-push on e2e-tests.
 
@@ -26,3 +26,4 @@
 |------|-------------|
 | `bb450a3` | feat(db): Goal 1 — 7 FK indexes + 10 tests |
 | `fc0afc7` | fix(deps): Goal 2 — resolve 5 dependency CVEs |
+| `af42305` | feat(a11y): Goal 3 — WCAG AAA (aria-busy, motion-reduce, 35 tests) |
